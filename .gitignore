@@ -1,0 +1,13 @@
+# Python virtual environment
+ai_python_backend/venv/
+
+# Python cache
+ai_python_backend/__pycache__/
+*.pyc
+
+# Environment variables and secrets
+# IMPORTANT: Never commit your .env file
+ai_python_backend/.env
+
+# Vercel local configuration
+ai_python_backend/.vercel/
